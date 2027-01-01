@@ -1,0 +1,27 @@
+.layout {
+  display: grid;
+  grid-template: 'sidebar map' minmax(0, 1fr) 'sidebar range' auto / 340px minmax(0, 1fr);
+  height: 100dvh;
+}
+.map {
+  grid-area: map;
+  min-height: 0;
+}
+.range {
+  grid-area: range;
+  min-width: 0;
+}
+.sidebar {
+  grid-area: sidebar;
+  overflow-y: auto;
+  border-right: 1px solid var(--line);
+}
+@media (max-width: 800px) {
+  .layout {
+    grid-template: 'map' 45dvh 'range' auto 'sidebar' minmax(0, 1fr) / minmax(0, 1fr);
+  }
+  .sidebar {
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+}

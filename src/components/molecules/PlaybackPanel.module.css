@@ -1,0 +1,49 @@
+.panel {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 6px 10px;
+  width: min(340px, calc(100% - 64px));
+  padding: 10px 10px 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+.now {
+  font-variant-numeric: tabular-nums;
+}
+.now strong {
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+.clock {
+  margin-left: 8px;
+  color: var(--ink-soft);
+}
+.panel .close {
+  justify-self: end;
+  padding: 0 8px;
+}
+.move {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink-soft);
+}
+.panel input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--accent);
+}
+.panel select {
+  min-height: 30px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: inherit;
+  font: inherit;
+}

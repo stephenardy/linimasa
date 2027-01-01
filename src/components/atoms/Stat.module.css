@@ -1,0 +1,13 @@
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+.stat dd {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+.stat dt {
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}

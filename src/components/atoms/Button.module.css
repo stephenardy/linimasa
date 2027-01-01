@@ -1,0 +1,32 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  white-space: nowrap;
+}
+.button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.quiet:hover:not(:disabled) {
+  background: var(--surface-sunken);
+}
+.quiet[aria-pressed='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.solid {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+.solid:hover {
+  filter: brightness(1.1);
+}

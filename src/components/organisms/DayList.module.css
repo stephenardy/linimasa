@@ -1,0 +1,20 @@
+.day {
+  position: sticky;
+  top: 0;
+  padding: 10px 20px 6px;
+  background: var(--surface);
+  font-size: 1rem;
+  font-weight: 650;
+  z-index: 1;
+}
+.day span {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+.empty,
+.more {
+  padding: 20px;
+}
+.empty {
+  color: var(--ink-soft);
+}

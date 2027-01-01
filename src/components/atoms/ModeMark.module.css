@@ -1,0 +1,12 @@
+.mark {
+  flex: none;
+  display: inline-block;
+  width: 16px;
+  border-top: 4px solid;
+  border-radius: 2px;
+}
+.dashed {
+  border-top-style: dashed;
+  border-top-width: 2px;
+  border-radius: 0;
+}

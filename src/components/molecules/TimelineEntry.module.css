@@ -1,0 +1,40 @@
+.entry {
+  display: grid;
+  grid-template-columns: 50px 18px 1fr;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 20px;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+.entry:hover {
+  background: var(--surface-sunken);
+}
+.entry:focus-visible {
+  outline-offset: -2px;
+}
+.entry[aria-pressed='true'] {
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+}
+.time {
+  color: var(--ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.icon {
+  display: flex;
+  align-items: center;
+  height: 1.4em;
+}
+.body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.place {
+  font-weight: 600;
+}
+.detail {
+  color: var(--ink-soft);
+  font-size: 0.87rem;
+}

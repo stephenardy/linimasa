@@ -1,0 +1,27 @@
+.panel {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 24px;
+}
+.panel[data-over] {
+  outline: 3px dashed var(--accent);
+  outline-offset: -16px;
+}
+.content {
+  display: grid;
+  justify-items: start;
+  gap: 16px;
+  max-width: 420px;
+}
+.content h1 {
+  font-size: 2.5rem;
+  line-height: 1.1;
+}
+.error {
+  padding-left: 12px;
+  border-left: 3px solid light-dark(#dc3c3d, #eb6263);
+}
+.note {
+  color: var(--ink-soft);
+}

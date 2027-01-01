@@ -1,0 +1,20 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 12px;
+}
+.header h1 {
+  font-size: 1.35rem;
+}
+.filters {
+  display: grid;
+  gap: 18px;
+  padding: 0 20px 18px;
+  border-bottom: 1px solid var(--line);
+}
+.stats {
+  display: flex;
+  gap: 32px;
+  margin: 0;
+}
